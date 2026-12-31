@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img" aria-label="Aaron Rai, software engineer">
+<rect x=".5" y=".5" width="999" height="249" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="54" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="60" font-weight="700" fill="#1f2328">Aaron Rai</text>
+<text x="56" y="144" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#59636e">Software engineer. Ignition modules, factory software, and web apps.</text>
+<rect x="56" y="196" width="147" height="14" fill="#2da44e"/><rect x="206" y="196" width="11" height="14" fill="#d4a72c"/><rect x="220" y="196" width="193" height="14" fill="#2da44e"/><rect x="416" y="196" width="23" height="14" fill="#cf222e"/><rect x="442" y="196" width="89" height="14" fill="#2da44e"/><rect x="534" y="196" width="7" height="14" fill="#d4a72c"/><rect x="544" y="196" width="245" height="14" fill="#2da44e"/><rect x="792" y="196" width="15" height="14" fill="#d4a72c"/><rect x="810" y="196" width="131" height="14" fill="#2da44e"/><rect x="944" y="196" width="4" height="14" fill="#1f2328"/>
+</svg>
