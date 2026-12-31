@@ -1,52 +1,69 @@
-# Yo 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Aaron Rai, software engineer. Ignition modules, factory software, and web apps." width="100%">
+</picture>
 
 <p align="center">
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=aaronrai24">
-    <a href="https://aaron-rai.github.io/personal-portfolio/index.html">
-        <img src="https://img.shields.io/badge/Portfolio-My%20Portfolio-blue">
-    </a>
+  <a href="https://aaron-rai.github.io/personal-portfolio/index.html"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=flat-square" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/aaron-r-3448011a0"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square" alt="LinkedIn"></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=aaronrai24" alt="Visitor count">
 </p>
 
-```python
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
+# Yo 👋
 
+```python
 class SoftwareEngineer:
     name = "Aaron Rai"
-    role = "Software Engineer"
-    language_spoken = ["en_US"]
+    builds = ["Ignition modules", "manufacturing software", "web apps", "homelab things"]
+    workflow = ["plan", "pair with Claude Code", "review the diff", "ship"]
 
     def say_hi(self):
         print("Thanks for dropping by, hope you find some of my work interesting.")
 
-if __name__ == "__main__":
-    me = SoftwareEngineer()
-    me.say_hi()
+
+SoftwareEngineer().say_hi()
 ```
+
+## 🤖 How I use AI
+
+I use Claude Code as a pair programmer, and I read the code before it ships.
+
+- **Context lives in the repo.** Projects like [Designer++](https://github.com/aaron-rai/designer-plus-plus/blob/HEAD/CLAUDE.md) and [Homebase](https://github.com/aaron-rai/homebase/blob/HEAD/CLAUDE.md) have a `CLAUDE.md`, so the agent starts with the project's context.
+- **Repeat work becomes a command.** Homebase has [custom commands](https://github.com/aaron-rai/homebase/tree/HEAD/.claude/commands) for commits, changelogs, and pull requests.
+- **Agents need good tools.** I also build MCP servers, which let AI agents work with real systems.
 
 ## 🔧 Technologies & Tools
 
-**Programming Languages:**
+**Languages**
 
-![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=306998&color=306998)
-![Java](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=openjdk&logoColor=white&color=ED8B00)
-![TypeScript](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=3178C6)
-![SQL](https://img.shields.io/badge/Code-SQL-orange?style=flat&logo=postgresql&logoColor=white&color=4479A1)
-![HTML](https://img.shields.io/badge/Code-HTML-informational?style=flat&logo=html5&logoColor=white&color=E34F26)
-![CSS](https://img.shields.io/badge/Code-CSS-informational?style=flat&logo=css3&logoColor=white&color=1572B6)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B85C00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-44617B?style=flat-square)
+![Shell](https://img.shields.io/badge/Shell-3A7D1E?style=flat-square&logo=gnubash&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-C9401A?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 
-**Tools and Services:**
+**Frameworks and platforms**
 
-![Docker](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=2496ED&color=2496ED)
-![Figma](https://img.shields.io/badge/Tools-Figma-informational?style=flat&logo=figma&logoColor=F24E1E&color=F24E1E)
-![Ignition](https://img.shields.io/badge/Platform-Ignition-informational?style=flat&logo=ignition&color=1A1A1A)
-![npm](https://img.shields.io/badge/Tools-npm-informational?style=flat&logo=npm&logoColor=CB3837&color=CB3837)
-![Node.js](https://img.shields.io/badge/Tools-Node.js-informational?style=flat&logo=node.js&logoColor=339933&color=339933)
-![Git](https://img.shields.io/badge/Tools-Git-informational?style=flat&logo=git&logoColor=F05032&color=F05032)
-![GitHub Actions](https://img.shields.io/badge/CI/CD-GitHub%20Actions-informational?style=flat&logo=github-actions&logoColor=2088FF&color=2088FF)
-![Discord](https://img.shields.io/badge/Discord-7289DA?style=flat&logo=discord&logoColor=white)
+![Ignition](https://img.shields.io/badge/Ignition-1A1A1A?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-3C7A36?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B7285?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Databases:**
+**AI**
 
-![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=336791&color=336791)
-![MSSQL](https://img.shields.io/badge/Database-MSSQL-informational?style=flat&logo=microsoft-sql-server&logoColor=CC2927&color=CC2927)
+![Claude Code](https://img.shields.io/badge/Claude_Code-B5573A?style=flat-square&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+
+**Tools and databases**
+
+![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-C73A1D?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1F6FEB?style=flat-square&logo=githubactions&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-17708A?style=flat-square&logo=traefikproxy&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-B93A13?style=flat-square&logo=figma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square)
