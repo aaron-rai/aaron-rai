@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://aaron-rai.github.io/personal-portfolio/index.html"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=flat-square" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/aaron-r-3448011a0"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://buymeacoffee.com/aaronrai"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=aaronrai24" alt="Visitor count">
 </p>
 
